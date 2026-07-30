@@ -1,0 +1,22 @@
+# Never copy a host virtualenv into the image
+myenv/
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local dev artifacts
+db.sqlite3
+*.log
+.env
+
+# Git / CI
+.git/
+.gitignore
+.github/
+
+# Editor
+.idea/
+.vscode/
